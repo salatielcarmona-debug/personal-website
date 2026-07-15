@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>[Your Name] — Growth, Tech & Commercial Strategy</title>
+<title>[Salatiel Carmona] — Growth, Tech & Commercial Strategy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -278,7 +278,7 @@
     <div class="contact-note">
       <p>If you're building something that needs growth, sales, or commercial leadership — I want to hear about it. Send a message directly and I'll respond personally.</p>
       <p>[your.email@example.com] · [LinkedIn URL] · [City, if relevant]</p>
-      <p class="admin-note">This site is maintained solely by [Your Name]. Messages sent below reach me directly; site content is administered exclusively by me and is not editable by visitors.</p>
+      <p class="admin-note">This site is maintained solely by [Salatiel Carmona]. Messages sent below reach me directly; site content is administered exclusively by me and is not editable by visitors.</p>
     </div>
     <form id="contactForm">
       <div>
@@ -300,8 +300,8 @@
 
 <footer>
   <div class="wrap">
-    <p>© 2026 [Your Name]. All rights reserved.</p>
-    <p>Site content administered exclusively by [Your Name].</p>
+    <p>© 2026 [Salatiel Carmona]. All rights reserved.</p>
+    <p>Site content administered exclusively by [Salatiel Carmona].</p>
   </div>
 </footer>
 
